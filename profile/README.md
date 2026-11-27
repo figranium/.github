@@ -1,27 +1,29 @@
 <div align="center">
-  <img src="https://cdn-uploads.huggingface.co/production/uploads/6a39ee0cab29916be1ab61d3/qyJiWjnO-YZu4Blgpktgm.png" alt="Figranium">
+  <a href="https://figranium.dev">
+    <img src="https://cdn-uploads.huggingface.co/production/uploads/6a39ee0cab29916be1ab61d3/qyJiWjnO-YZu4Blgpktgm.png" alt="Figranium" width="600">
+  </a>
 
-  **Visual browser automation, turned into reusable tools.**
+  **Accurate, hyperlight autonomous browser and UI automation.**
 
   <p>
     <a href="https://figranium.dev"><strong>Website</strong></a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://figranium.dev/docs"><strong>Documentation</strong></a>
+    <a href="https://huggingface.co/figranium"><strong>Hugging Face</strong></a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
     <a href="https://community.figranium.dev"><strong>Community</strong></a>
   </p>
 </div>
 
-Figranium is an open-source ecosystem for browser automation—uniting a cloud and self-hosted workflow platform, specialized AI models, official SDKs, and agent integrations. Create a Task once with blocks, variables, control flow, extraction, JavaScript, and browser state—then reuse that same Task wherever you need it.
+Figranium builds open-source browser automation infrastructure, standalone CLI agent tooling, and compact open-weight UI grounding models designed for fast, deterministic, self-hosted execution without heavy multimodal VLM overhead.
 
-- **Visual & deterministic platform** — model browser workflows visually and execute saved Tasks via REST API, schedules, or webhooks, either self-hosted or in the cloud.
-- **Specialized AI models** — open-weight models built for browser automation.
-- **MCP for AI agents** — give Codex, Claude, Cursor, Copilot, and other MCP clients access to the browser tools you have already defined.
-- **Built for real workflows** — structured results, persistent Cookie States, scoped API keys, 1Password Vault support, proxies, Cabinets, and execution history.
-- **Integrations** — use Figranium with n8n, Zapier, Make, Dify, Activepieces, and any application that can call an API.
+## Projects
 
-### Explore the ecosystem
+* **[Figranium](https://github.com/figranium/figranium)** — Open-source, GPL-licensed, self-hosted browser automation platform built on Playwright and Docker for accurate, hyperlight autonomous web execution.
+* **[Folate](https://github.com/figranium/folate)** (`Apache-2.0`) — Lightweight, CPU-efficient neural DOM element ranker (`110M` ELECTRA-base cross-encoder, ~107 MB INT8 ONNX) for zero-hallucination single-step web UI grounding (`click`, `type`, `select`, `hover`) via `onnxruntime`. Includes a browser-native WebGPU/WASM demo on [Hugging Face Spaces](https://huggingface.co/spaces/figranium/folate-demo).
+* **[Frowse](https://github.com/figranium/frowse)** — Standalone CLI browser automation tool powered by Folate that serves as a drop-in replacement for `agent-browser` and reduces agent context token usage by 54%–91%.
+* **[Fiptcha](https://github.com/figranium/fiptcha)** (`Apache-2.0`) — Local, CPU-efficient vision-language CAPTCHA solver (`Florence-2-base-ft`, ~431 MB INT8 ONNX) supporting `<OCR>` and `<CAPTION_TO_PHRASE_GROUNDING>` across distorted text, slider puzzles, drag-end targets, image rotations, icon/text clicks, and visual reasoning challenges.
+* **[AndroidFolate](https://github.com/figranium/androidfolate)** *(Upcoming — January 2027, `Apache-2.0`)* — On-device neural UI element ranker (`335M` ELECTRA-large, ~335 MB INT8 LiteRT) for multi-framework Android accessibility trees (Native Views / Jetpack Compose, React Native, Flutter, WebView) with mobile NPU acceleration and first-class desktop emulator host offloading.
 
-- [Figranium](https://github.com/figranium/figranium) — visual browser automation platform
-- [Figranium MCP](https://github.com/figranium/figranium-mcp) — turn Figranium Tasks into MCP tools
-- [JavaScript SDK](https://github.com/figranium/figranium-js) · [Python SDK](https://github.com/figranium/figranium-py) · [Swift SDK](https://github.com/figranium/figranium-swift) · [Kotlin SDK](https://github.com/figranium/figranium-kotlin)
+## License
+
+Each repository is distributed under its respective open-source license—see individual `LICENSE` files for details.
