@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/figranium/figranium/main/banner.png" alt="Figranium">
+  <img src="https://cdn-uploads.huggingface.co/production/uploads/6a39ee0cab29916be1ab61d3/qyJiWjnO-YZu4Blgpktgm.png" alt="Figranium">
 
   **Visual browser automation, turned into reusable tools.**
 
