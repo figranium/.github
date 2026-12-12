@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://figranium.dev">
-    <img src="https://cdn-uploads.huggingface.co/production/uploads/6a39ee0cab29916be1ab61d3/qyJiWjnO-YZu4Blgpktgm.png" alt="Figranium" width="600">
+    <img src="https://raw.githubusercontent.com/figranium/.github/main/figranium_banner.png" alt="Figranium" width="600">
   </a>
 
   **Accurate, hyperlight autonomous browser and UI automation.**
